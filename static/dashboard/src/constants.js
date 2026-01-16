@@ -44,3 +44,5 @@ THEME_COLOURS_DICT_FINE[NON_HUMAN_CENTRIC] = {
   background: NON_HUMAN_CENTRIC_COLOUR,
   text: WHITE,
 };
+
+export const URL_BASE = 'https://3444ea1a8a4c.ngrok-free.app';

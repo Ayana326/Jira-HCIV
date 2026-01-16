@@ -25,14 +25,16 @@ resources:
     tunnel:
       port: 3000
 app:
-  id: ari:cloud:ecosystem::app/2b7a5677-c171-4bca-9814-818e8bf2943d
+  id: ari:cloud:ecosystem::app/35460ff1-7254-4b0f-a970-cbd9faacb1b8
+  runtime:
+    name: nodejs20.x
 permissions:
   scopes:
     - read:jira-work
   external:
     fetch:
       backend:
-        - https://827a-101-173-87-5.ngrok-free.app/*
+        - https://3444ea1a8a4c.ngrok-free.app/*
   content:
     styles:
       - unsafe-inline
